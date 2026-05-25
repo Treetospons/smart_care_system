@@ -2,6 +2,19 @@ apply plugin: "com.android.application"
 apply plugin: "org.jetbrains.kotlin.android"
 apply plugin: "com.facebook.react"
 
+// This is the configuration environment.
+project.ext.envConfigFiles = [
+    devDebug: ".env.develop",
+    devRelease: ".env.develop",
+    stgDebug: ".env.staging",
+    stgRelease: ".env.staging",
+    prdDebug: ".env.production",
+    prdRelease: ".env.production",
+]
+
+// 2nd line, add a new apply:
+apply from: project(':react-native-config').projectDir.getPath() + "/dotenv.gradle"
+
 /**
  * This is the configuration block to customize your React Native Android app.
  * By default you don't need to apply any configuration, just uncomment the lines you need.
@@ -82,8 +95,10 @@ android {
         applicationId "com.smart_care_system"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode project.env.get("VERSION_CODE").toInteger()
+        versionName project.env.get("VERSION_NAME")
+        resValue "string", "build_config_package", "com.smart_care_system"
+        resValue "string", "com.smart_care_system", project.env.get("APPLICATION_ID")
     }
     signingConfigs {
         debug {
@@ -105,11 +120,27 @@ android {
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
         }
     }
+    flavorDimensions "default"
+    productFlavors {
+        dev {
+            resValue "string", "app_name", project.env.get("APP_NAME")
+            applicationIdSuffix ".dev"
+        }
+        stg {
+            resValue "string", "app_name", project.env.get("APP_NAME")
+            applicationIdSuffix ".stg"
+        }
+        prd {
+            resValue "string", "app_name", project.env.get("APP_NAME")
+            applicationIdSuffix ""
+        }
+    }
 }
 
 dependencies {
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
+    implementation project(':react-native-config')
 
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")

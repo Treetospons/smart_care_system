@@ -1,0 +1,61 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-Bold.ttf",
+      "sha1": "bb696d472af7e19206324b9d5da96b97d4d64d95"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-ExtraLight.ttf",
+      "sha1": "fc0edcdda7879d4645361a4405bac8192686bd85"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-Light.ttf",
+      "sha1": "71ebaf484308c249a17beef4470cc1a4b621769e"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-Medium.ttf",
+      "sha1": "f66e73b2ccaccf155b1a4a88d431243d9c50084c"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-Regular.ttf",
+      "sha1": "0e1747a2944b4d82da8e740faf2edf501abed773"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-SemiBold.ttf",
+      "sha1": "ac501f9751a07baf0359f0bb104bbfda8e02af5c"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSansThaiLooped/IBMPlexSansThaiLooped-Thin.ttf",
+      "sha1": "6cf0ce2b323495e5416dcd651bcac48dada6e588"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-Bold.ttf",
+      "sha1": "606f1b32433c9b6902d97c657f9b3a2f89bab582"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-ExtraLight.ttf",
+      "sha1": "8c8c67a8c0ffac6da8093fea6a710e4e69492916"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-Italic.ttf",
+      "sha1": "9511da5fd2efd40a427ba6489635569d85a7a683"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-Light.ttf",
+      "sha1": "88b01027e4d47b1cb0f4e6fbae888ddc81866f78"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-Medium.ttf",
+      "sha1": "c328c76cab7078b89d925d73809f03c12a00143a"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-Regular.ttf",
+      "sha1": "ea07d33f23fb6c4856a642d035c463dc99a7f88a"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans/PlusJakartaSans-SemiBold.ttf",
+      "sha1": "576ccf10be11652fc309f3682a327a98847c596e"
+    }
+  ]
+}

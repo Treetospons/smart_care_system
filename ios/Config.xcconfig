@@ -1,0 +1,10 @@
+//
+//  Config.xcconfig
+//  smart_care_system
+//
+//  Created by Treetospon on 23/5/2569 BE.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+#include? "tmp.xcconfig"
